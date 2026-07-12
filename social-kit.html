@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SAPMOK Social Kit — Templates for Instagram, Facebook, TikTok &amp; Google</title>
+<meta name="description" content="SAPMOK social media template kit: avatar, Instagram posts and stories, Facebook cover, TikTok covers and Google Business Profile assets — with the caption bank and posting rhythm.">
+<link rel="stylesheet" href="assets/css/sapmok.css">
+<style>
+  .scale-box{overflow:hidden;}
+  .tpl-scale{transform-origin:top left;}
+  .tpl{position:relative; overflow:hidden; font-family:var(--body);}
+  .tpl .grain::after{content:""; position:absolute; inset:0; pointer-events:none;
+    background-image:radial-gradient(rgba(38,34,28,.18) 1.2px, transparent 1.5px);
+    background-size:6px 6px; opacity:.55;}
+  .tpl-item{display:flex; flex-direction:column;}
+  .kit-note{background:var(--bone-hi); border:1px solid var(--rule); padding:18px 20px; font-size:13.5px; color:var(--umber); max-width:760px; margin:12px 0 4px;}
+  .caption-bank{max-width:760px;}
+  .caption-bank li{font-family:var(--journal); font-style:italic; font-size:15px; color:var(--umber);
+    padding:9px 0; border-bottom:1px dashed rgba(74,63,46,.35); list-style:none;}
+  .caption-bank li b{font-family:var(--cond); font-style:normal; font-weight:700; letter-spacing:.16em;
+    text-transform:uppercase; font-size:11.5px; color:var(--ember); display:block;}
+</style>
+</head>
+<body>
+
+<div class="announce">Internal kit — templates for posting; not a public page of the store</div>
+
+<header class="site-head">
+  <div class="wrap head-row">
+    <div class="head-left">
+      <button class="nav-toggle" aria-expanded="false">Menu</button>
+      <nav class="nav-l" aria-label="Primary">
+        <a href="shop.html">Field Kit</a>
+        <a href="journal.html">Journal</a>
+      </nav>
+    </div>
+    <a class="lockup" href="index.html" aria-label="SAPMOK — home">
+      <svg viewBox="0 0 100 82" aria-hidden="true"><use href="#crownedstint" fill="currentColor" stroke="currentColor"/></svg>
+      <span class="wm">SAPMOK</span>
+      <span class="fl">FIELD APPAREL</span>
+    </a>
+    <div class="head-right">
+      <nav class="nav-r" aria-label="Primary">
+        <a href="about.html">The House</a>
+        <a href="trading-post.html">Trading Post</a>
+      </nav>
+      <div class="head-tools"><a href="index.html">Back to site</a></div>
+    </div>
+  </div>
+  <nav class="mobile-nav" aria-label="Mobile">
+    <a href="index.html">Home</a><a href="shop.html">Field Kit</a><a href="journal.html">Journal</a>
+  </nav>
+</header>
+
+<section class="block-tight">
+  <div class="wrap">
+    <div class="eyebrow">@sapmokfield · #TheLongWayRound · #SapmokField</div>
+    <h1 class="sec-title" style="font-size:clamp(32px,5vw,48px);">The Social Kit</h1>
+    <p class="sec-note">One system for Instagram, Facebook, TikTok and Google. Grid rhythm <b>2:1:1</b> — two field photographs, one product still, one journal line. The avatar is always the coin. Dawn or dusk light only; film grain welcome; never studio-clean, never safari costume. Exported PNGs of every template live in <code class="chip">assets/social/</code>; the strategy lives in <code class="chip">docs/social-strategy.md</code>.</p>
+  </div>
+</section>
+
+<!-- ================= THE COIN ================= -->
+<section class="block-tight">
+  <div class="wrap">
+    <h2 class="sec-title" style="font-size:26px;">01 · The avatar — always the coin</h2>
+    <div class="tpl-row">
+      <div class="tpl-item">
+        <div class="scale-box" style="width:200px;height:200px;">
+          <div class="tpl-scale" style="transform:scale(0.4);">
+            <div class="tpl" id="tpl-avatar" style="width:500px;height:500px;background:#3E4A2E;display:grid;place-items:center;">
+              <div style="width:380px;height:380px;border-radius:50%;border:6px solid #C8A469;display:grid;place-items:center;">
+                <svg viewBox="0 0 100 82" style="width:230px;color:#EFE8D8;"><use href="#crownedstint" fill="currentColor" stroke="currentColor"/></svg>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tpl-label">Profile avatar · 500×500 · all channels</div>
+      </div>
+      <div class="kit-note">The bird-only roundel is the face on every channel — Instagram, Facebook, TikTok, Google Business Profile, YouTube. Never the full wordmark in a circle crop, never a photo. Bone on cuckoo green, brass ring.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= INSTAGRAM ================= -->
+<section class="block-tight">
+  <div class="wrap">
+    <h2 class="sec-title" style="font-size:26px;">02 · Instagram — the journal, in squares</h2>
+    <div class="tpl-row">
+
+      <!-- field photo post -->
+      <div class="tpl-item">
+        <div class="scale-box" style="width:270px;height:270px;">
+          <div class="tpl-scale" style="transform:scale(0.25);">
+            <div class="tpl grain" id="tpl-ig-field" style="width:1080px;height:1080px;">
+              <div class="scene-dawn" style="position:absolute;inset:0;"></div>
+              <svg style="position:absolute;top:14%;right:12%;width:340px;color:rgba(38,34,28,.55);" viewBox="0 0 120 24"><use href="#flock"/></svg>
+              <svg style="position:absolute;left:0;right:0;bottom:0;width:100%;height:44%;color:#2C3620;" preserveAspectRatio="none" viewBox="0 0 200 100"><use href="#acacia" fill="currentColor"/></svg>
+              <div style="position:absolute;top:54px;left:60px;font-family:var(--cond);font-weight:600;font-size:26px;letter-spacing:.34em;text-transform:uppercase;color:rgba(239,232,216,.92);">The Long Way Round · Dispatch No. 12</div>
+              <div style="position:absolute;left:60px;bottom:150px;font-family:var(--journal);font-style:italic;font-size:54px;line-height:1.3;color:#EFE8D8;text-shadow:0 2px 8px rgba(0,0,0,.45);max-width:760px;">“We left before the francolins woke.”</div>
+              <div style="position:absolute;left:60px;bottom:70px;font-family:var(--hand);font-size:44px;color:#D8C9A8;">05:14 — iMfolozi</div>
+              <svg viewBox="0 0 100 82" style="position:absolute;right:60px;bottom:60px;width:110px;color:#EFE8D8;opacity:.9;"><use href="#crownedstint" fill="currentColor" stroke="currentColor"/></svg>
+            </div>
+          </div>
+        </div>
+        <div class="tpl-label">IG post A · 1080×1080 · field photo + journal line</div>
+      </div>
+
+      <!-- product still post -->
+      <div class="tpl-item">
+        <div class="scale-box" style="width:270px;height:270px;">
+          <div class="tpl-scale" style="transform:scale(0.25);">
+            <div class="tpl" id="tpl-ig-product" style="width:1080px;height:1080px;background:#EFE8D8;">
+              <div style="position:absolute;top:0;left:0;right:0;height:34px;"><svg width="100%" height="34" preserveAspectRatio="none"><rect width="100%" height="34" fill="url(#civetSand)"/></svg></div>
+              <div style="position:absolute;top:96px;left:0;right:0;text-align:center;font-family:var(--cond);font-weight:600;font-size:26px;letter-spacing:.4em;text-transform:uppercase;color:#A07E4B;">SAPMOK · Field Apparel · No. 01</div>
+              <div style="position:absolute;top:170px;left:190px;width:700px;height:520px;border:1px solid #CFC2A0;background:#FAF6EB;box-shadow:0 18px 40px rgba(38,34,28,.18);">
+                <div class="scene-storm grain" style="position:absolute;inset:16px;bottom:auto;height:380px;">
+                  <svg style="position:absolute;left:0;right:0;bottom:0;width:100%;height:40%;color:#26221C;opacity:.8;" preserveAspectRatio="none" viewBox="0 0 200 100"><use href="#ridge" fill="currentColor"/></svg>
+                  <div style="position:absolute;left:20px;bottom:14px;font-family:var(--cond);font-size:20px;letter-spacing:.22em;text-transform:uppercase;color:rgba(239,232,216,.9);background:rgba(38,34,28,.55);padding:8px 16px;">Product still on bone</div>
+                </div>
+                <div style="position:absolute;left:0;right:0;bottom:20px;text-align:center;">
+                  <div style="font-family:var(--cond);font-weight:700;font-size:40px;letter-spacing:.16em;text-transform:uppercase;color:#3E4A2E;">Hamerkop — Trail Jacket</div>
+                  <div style="font-family:var(--cond);font-weight:600;font-size:27px;letter-spacing:.14em;color:#26221C;margin-top:6px;">R 3 400 · first run of 300, hand-numbered</div>
+                </div>
+              </div>
+              <div style="position:absolute;bottom:200px;left:0;right:0;text-align:center;font-family:var(--journal);font-style:italic;font-size:34px;color:#4b4436;">“Sealed like the rain bird builds — properly, and once.”</div>
+              <div style="position:absolute;bottom:96px;left:50%;transform:translateX(-50%);background:#C2571B;color:#EFE8D8;font-family:var(--cond);font-weight:600;font-size:26px;letter-spacing:.26em;text-transform:uppercase;padding:20px 46px;">Field Kit — link in bio</div>
+            </div>
+          </div>
+        </div>
+        <div class="tpl-label">IG post B · 1080×1080 · product still (ticket style)</div>
+      </div>
+
+      <!-- journal quote post -->
+      <div class="tpl-item">
+        <div class="scale-box" style="width:270px;height:270px;">
+          <div class="tpl-scale" style="transform:scale(0.25);">
+            <div class="tpl" id="tpl-ig-quote" style="width:1080px;height:1080px;background:#3E4A2E;">
+              <div style="position:absolute;top:80px;left:80px;font-family:var(--cond);font-weight:600;font-size:26px;letter-spacing:.34em;text-transform:uppercase;color:#C8A469;">From the field journal</div>
+              <div style="position:absolute;top:260px;left:80px;right:80px;font-family:var(--journal);font-style:italic;font-size:64px;line-height:1.45;color:#EFE8D8;">“The satchel has learned the shape of the field guide.<br>Keeping the dent.”</div>
+              <div style="position:absolute;bottom:210px;left:80px;font-family:var(--hand);font-size:46px;color:#D8C9A8;">day 12, waterberg</div>
+              <div style="position:absolute;bottom:80px;left:80px;display:flex;gap:60px;color:rgba(216,201,168,.5);">
+                <svg viewBox="0 0 15 21" style="width:30px;transform:rotate(-13deg);"><use href="#spoor"/></svg>
+                <svg viewBox="0 0 15 21" style="width:30px;transform:rotate(13deg) translateY(-10px);"><use href="#spoor"/></svg>
+                <svg viewBox="0 0 15 21" style="width:30px;transform:rotate(-13deg);"><use href="#spoor"/></svg>
+              </div>
+              <svg viewBox="0 0 100 82" style="position:absolute;right:80px;bottom:70px;width:120px;color:#D8C9A8;"><use href="#crownedstint" fill="currentColor" stroke="currentColor"/></svg>
+            </div>
+          </div>
+        </div>
+        <div class="tpl-label">IG post C · 1080×1080 · journal line on green</div>
+      </div>
+
+      <!-- story -->
+      <div class="tpl-item">
+        <div class="scale-box" style="width:238px;height:423px;">
+          <div class="tpl-scale" style="transform:scale(0.22);">
+            <div class="tpl grain" id="tpl-ig-story" style="width:1080px;height:1920px;background:#26221C;">
+              <div style="position:absolute;top:0;left:0;right:0;height:60px;"><svg width="100%" height="60" preserveAspectRatio="none"><rect width="100%" height="60" fill="url(#civetGreen)"/></svg></div>
+              <div style="position:absolute;bottom:0;left:0;right:0;height:60px;"><svg width="100%" height="60" preserveAspectRatio="none"><rect width="100%" height="60" fill="url(#civetGreen)"/></svg></div>
+              <div class="scene-river bw" style="position:absolute;top:330px;left:70px;right:70px;height:900px;filter:grayscale(1) contrast(1.1);">
+                <svg style="position:absolute;left:0;right:0;bottom:0;width:100%;height:42%;color:#26221C;" preserveAspectRatio="none" viewBox="0 0 200 100"><use href="#acacia" fill="currentColor"/></svg>
+              </div>
+              <div style="position:absolute;top:150px;left:0;right:0;text-align:center;font-family:var(--cond);font-weight:600;font-size:30px;letter-spacing:.4em;text-transform:uppercase;color:#D8C9A8;">New dispatch · The Long Way Round</div>
+              <div style="position:absolute;top:1270px;left:90px;right:90px;text-align:center;font-family:var(--hand);font-size:64px;line-height:1.15;color:#EFE8D8;transform:rotate(-1.5deg);">fresh spoor at the crossing —<br>maybe an hour old.</div>
+              <div style="position:absolute;bottom:170px;left:50%;transform:translateX(-50%);border:2px solid #C8A469;color:#C8A469;font-family:var(--cond);font-weight:600;font-size:28px;letter-spacing:.3em;text-transform:uppercase;padding:20px 48px;white-space:nowrap;">Read it — link</div>
+            </div>
+          </div>
+        </div>
+        <div class="tpl-label">IG story / reel end-card · 1080×1920 · civet-edge frame</div>
+      </div>
+    </div>
+
+    <div class="kit-note"><b>The grid rhythm — 2 : 1 : 1.</b> Two field photographs (template A energy, straight from the Guides’ Circle journals), then one product still (B), then one journal line (C). Three to four posts a week; stories daily when in the field, silent when there’s nothing true to say. Reels are cut like mini-documentaries — dawn light, hands and tools, six seconds of quiet before any words.</div>
+  </div>
+</section>
+
+<!-- ================= FACEBOOK / GOOGLE / TIKTOK ================= -->
+<section class="block-tight">
+  <div class="wrap">
+    <h2 class="sec-title" style="font-size:26px;">03 · Facebook, Google &amp; TikTok</h2>
+    <div class="tpl-row">
+
+      <!-- fb cover -->
+      <div class="tpl-item">
+        <div class="scale-box" style="width:574px;height:219px;">
+          <div class="tpl-scale" style="transform:scale(0.35);">
+            <div class="tpl grain" id="tpl-fb-cover" style="width:1640px;height:624px;">
+              <div class="scene-dusk" style="position:absolute;inset:0;"></div>
+              <svg style="position:absolute;left:0;right:0;bottom:0;width:100%;height:52%;color:#26221C;" preserveAspectRatio="none" viewBox="0 0 200 100"><use href="#acacia" fill="currentColor"/></svg>
+              <svg style="position:absolute;top:10%;right:8%;width:220px;color:rgba(38,34,28,.6);" viewBox="0 0 120 24"><use href="#flock"/></svg>
+              <div style="position:absolute;top:120px;left:120px;">
+                <div style="display:flex;align-items:center;gap:26px;">
+                  <svg viewBox="0 0 100 82" style="width:110px;color:#EFE8D8;"><use href="#crownedstint" fill="currentColor" stroke="currentColor"/></svg>
+                  <div>
+                    <div style="font-family:var(--serif);font-weight:500;font-size:64px;letter-spacing:.38em;color:#EFE8D8;">SAPMOK</div>
+                    <div style="font-family:var(--serif);font-weight:600;font-size:20px;letter-spacing:.5em;color:#D8C9A8;margin-top:8px;">FIELD APPAREL · SOUTH AFRICA</div>
+                  </div>
+                </div>
+                <div style="font-family:var(--journal);font-style:italic;font-size:30px;color:#D8C9A8;margin-top:30px;">Built for the journey. Made for the wild.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tpl-label">Facebook page cover · 1640×624 (safe zone centre 1250×450)</div>
+      </div>
+
+      <!-- google cover -->
+      <div class="tpl-item">
+        <div class="scale-box" style="width:410px;height:231px;">
+          <div class="tpl-scale" style="transform:scale(0.4);">
+            <div class="tpl grain" id="tpl-google-cover" style="width:1024px;height:576px;">
+              <div class="scene-veld" style="position:absolute;inset:0;"></div>
+              <svg style="position:absolute;left:0;right:0;bottom:0;width:100%;height:48%;color:#2C3620;" preserveAspectRatio="none" viewBox="0 0 200 100"><use href="#acacia" fill="currentColor"/></svg>
+              <div style="position:absolute;top:90px;left:0;right:0;text-align:center;">
+                <svg viewBox="0 0 100 82" style="width:84px;margin:0 auto;color:#26221C;"><use href="#crownedstint" fill="currentColor" stroke="currentColor"/></svg>
+                <div style="font-family:var(--serif);font-weight:500;font-size:46px;letter-spacing:.38em;color:#26221C;margin-top:6px;">SAPMOK</div>
+                <div style="font-family:var(--cond);font-weight:600;font-size:19px;letter-spacing:.42em;text-transform:uppercase;color:#A34715;margin-top:8px;">Trading Post · Hoedspruit</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tpl-label">Google Business Profile cover · 1024×576 · per location</div>
+      </div>
+
+      <!-- google post -->
+      <div class="tpl-item">
+        <div class="scale-box" style="width:360px;height:270px;">
+          <div class="tpl-scale" style="transform:scale(0.3);">
+            <div class="tpl" id="tpl-google-post" style="width:1200px;height:900px;background:#EFE8D8;">
+              <div style="position:absolute;top:0;left:0;right:0;height:40px;"><svg width="100%" height="40" preserveAspectRatio="none"><rect width="100%" height="40" fill="url(#civetSand)"/></svg></div>
+              <div style="position:absolute;top:120px;left:90px;font-family:var(--cond);font-weight:600;font-size:28px;letter-spacing:.34em;text-transform:uppercase;color:#C2571B;">The tent pitches next</div>
+              <div style="position:absolute;top:200px;left:90px;right:90px;font-family:var(--cond);font-weight:700;font-size:72px;letter-spacing:.1em;text-transform:uppercase;line-height:1.05;color:#3E4A2E;">Kamogelo Market,<br>Hoedspruit — Saturday</div>
+              <div style="position:absolute;top:480px;left:90px;right:90px;font-family:var(--journal);font-style:italic;font-size:34px;color:#4b4436;">Patch bar, brass stamping, and the founding heroes — from 08:00 till the light goes.</div>
+              <div style="position:absolute;bottom:110px;left:90px;display:flex;align-items:center;gap:24px;">
+                <svg viewBox="0 0 100 82" style="width:74px;color:#3E4A2E;"><use href="#crownedstint" fill="currentColor" stroke="currentColor"/></svg>
+                <div style="font-family:var(--serif);font-size:30px;letter-spacing:.3em;color:#26221C;">SAPMOK</div>
+              </div>
+              <div style="position:absolute;bottom:110px;right:90px;background:#C2571B;color:#EFE8D8;font-family:var(--cond);font-weight:600;font-size:26px;letter-spacing:.24em;text-transform:uppercase;padding:18px 40px;">Directions</div>
+            </div>
+          </div>
+        </div>
+        <div class="tpl-label">Google post · 1200×900 · events &amp; circuit dates</div>
+      </div>
+
+      <!-- tiktok cover -->
+      <div class="tpl-item">
+        <div class="scale-box" style="width:238px;height:423px;">
+          <div class="tpl-scale" style="transform:scale(0.22);">
+            <div class="tpl grain" id="tpl-tiktok" style="width:1080px;height:1920px;">
+              <div class="scene-storm" style="position:absolute;inset:0;"></div>
+              <svg style="position:absolute;left:0;right:0;bottom:0;width:100%;height:40%;color:#161b10;" preserveAspectRatio="none" viewBox="0 0 200 100"><use href="#ridge" fill="currentColor"/></svg>
+              <div style="position:absolute;top:340px;left:80px;right:80px;font-family:var(--cond);font-weight:700;font-size:110px;line-height:1;letter-spacing:.06em;text-transform:uppercase;color:#EFE8D8;text-shadow:0 4px 18px rgba(0,0,0,.45);">The bird that builds before the storm</div>
+              <div style="position:absolute;top:900px;left:80px;font-family:var(--hand);font-size:60px;color:#D8C9A8;transform:rotate(-1.5deg);">— and the jacket we named for it</div>
+              <div style="position:absolute;bottom:220px;left:80px;font-family:var(--cond);font-weight:600;font-size:34px;letter-spacing:.3em;text-transform:uppercase;color:#C8A469;">@sapmokfield · #TheLongWayRound</div>
+            </div>
+          </div>
+        </div>
+        <div class="tpl-label">TikTok cover / title card · 1080×1920</div>
+      </div>
+    </div>
+
+    <div class="kit-note"><b>Channel roles.</b> Instagram is the journal in public — the flagship. Facebook carries the same posts plus events and the community of the lodge trade; the cover never changes with campaigns. Google Business Profile is per Trading Post location — covers, circuit-date posts, and reviews answered in journal voice. TikTok only when there is real field footage: tracking, repairs, the tent going up — never trends, never costume. YouTube holds the monthly six-to-eight-minute Circle film.</div>
+  </div>
+</section>
+
+<!-- ================= CAPTION BANK ================= -->
+<section class="block-tight">
+  <div class="wrap">
+    <h2 class="sec-title" style="font-size:26px;">04 · Caption bank — journal voice only</h2>
+    <ul class="caption-bank">
+      <li><b>Dawn / field</b>“The hamerkop builds before the storm. So did we. #TheLongWayRound”</li>
+      <li><b>Detail</b>“One ember toggle. Findable at 4am. #SapmokField”</li>
+      <li><b>Weather</b>“Rain, wind or shine — stay out longer.”</li>
+      <li><b>Repair story</b>“The thorn tree won the argument. The patch says otherwise.”</li>
+      <li><b>Guides’ Circle</b>“Month nine of the field test. The kit that comes back changed is the kit that goes into the range.”</li>
+      <li><b>Give-back</b>“A fixed share of every Hamerkop walks to the water. Reported in rand, every year.”</li>
+      <li><b>Trading Post</b>“The tent pitches at first light. Smell it before you see it.”</li>
+    </ul>
+    <div class="kit-note" style="margin-top:18px;"><b>Rules of the register.</b> Present tense, first light, real places. Two hashtags standing — #TheLongWayRound and #SapmokField — plus one campaign tag per Edition, retired with the run. Say “tested by working guides”, never “premium performance engineered for adventure”. If it sounds like advertising, rewrite it.</div>
+  </div>
+</section>
+
+<!-- footer -->
+<svg class="civet-band" preserveAspectRatio="none" viewBox="0 0 1200 34" aria-hidden="true"><rect width="1200" height="34" fill="url(#civetSand)"/></svg>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-base" style="border-top:none;">
+      <span>© SAPMOK Field Apparel · Social kit v1</span>
+      <span>Every journey leaves a trail</span>
+      <span>See docs/social-strategy.md</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/sapmok.js"></script>
+</body>
+</html>
